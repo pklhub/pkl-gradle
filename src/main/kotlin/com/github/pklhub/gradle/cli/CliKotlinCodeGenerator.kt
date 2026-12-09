@@ -36,11 +36,11 @@ class CliKotlinCodeGenerator(
                             try {
                                 outputFile.createParentDirectories().writeText(fileContents)
                             } catch (e: IOException) {
-                                throw CliException("I/O error writing file `$outputFile`.\nCause: ${e.message}")
+                                throw CliException("I/O error writing file `$outputFile`.\nCause: ${e.message}", 1)
                             }
                         }
                     } catch (e: KotlinCodeGeneratorException) {
-                        throw CliException(e.message!!)
+                        throw CliException(e.message!!, 1)
                     }
                 }
             }

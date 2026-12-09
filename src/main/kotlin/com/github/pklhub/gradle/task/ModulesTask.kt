@@ -1,5 +1,6 @@
 package com.github.pklhub.gradle.task
 
+import com.github.pklhub.gradle.cli.cliBaseOptions
 import com.github.pklhub.gradle.spec.ModulesSpec
 import com.github.pklhub.gradle.utils.PluginUtils
 import com.github.pklhub.gradle.utils.PluginUtils.parseModuleNotation
@@ -97,7 +98,7 @@ abstract class ModulesTask(
         get() {
             if (cachedOptions == null) {
                 cachedOptions =
-                    CliBaseOptions(
+                    cliBaseOptions(
                         getSourceModulesAsUris(),
                         patternsFromStrings(spec.allowedModules.get()),
                         patternsFromStrings(spec.allowedResources.get()),

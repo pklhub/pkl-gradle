@@ -13,9 +13,7 @@ val pklVersion = "0.33.1"
 val junitVersion = "5.11.3"
 
 dependencies {
-    implementation("org.pkl-lang:pkl-core:${pklVersion}")
-    implementation("org.pkl-lang:pkl-commons-cli:${pklVersion}")
-    implementation("org.pkl-lang:pkl-commons:${pklVersion}")
+    implementation("org.pkl-lang:pkl-tools:${pklVersion}")
     implementation("com.palantir.javapoet:javapoet:0.6.0")
     implementation("com.squareup:kotlinpoet:1.6.0")
     implementation(kotlin("reflect"))

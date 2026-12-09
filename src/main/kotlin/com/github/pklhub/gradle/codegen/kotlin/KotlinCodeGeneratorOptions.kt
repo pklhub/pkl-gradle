@@ -1,5 +1,6 @@
 package com.github.pklhub.gradle.codegen.kotlin
 
+import com.github.pklhub.gradle.cli.cliBaseOptions
 import org.pkl.commons.cli.CliBaseOptions
 import org.pkl.core.DataSize
 import org.pkl.core.DataSizeUnit
@@ -44,7 +45,7 @@ data class KotlinCodeGeneratorOptions(
 
     val setDefaultValues: Boolean = true,
 
-    val baseCliBaseOptions: CliBaseOptions = CliBaseOptions(
+    val baseCliBaseOptions: CliBaseOptions = cliBaseOptions(
         allowedResources = listOf("env:", "prop:", "file:", "modulepath:", "https:", "package:")
             .map { Pattern.compile(it) },
         allowedModules = listOf("repl:", "file:", "modulepath:", "https:", "pkl:", "package:", "projectpackage:")
