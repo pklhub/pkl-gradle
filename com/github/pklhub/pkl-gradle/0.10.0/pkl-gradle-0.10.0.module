@@ -1,0 +1,156 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.github.pklhub",
+    "module": "pkl-gradle",
+    "version": "0.10.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.8"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "pkl-gradle-0.10.0.jar",
+          "url": "pkl-gradle-0.10.0.jar",
+          "size": 165305,
+          "sha512": "b61c347220e7a186f28ce2048292fd094ea3bf5e1aff9a51835542a093e695e33f8cf26bd105b70848a11005e98a41eed8cb8d6568781cac62e312da3b1353c9",
+          "sha256": "b877752e194e088a4cbc93ed5a49d5aeae7c59c5b41de9792e925af5a69f632e",
+          "sha1": "7e69c4a7ea1953f78e75015debd4043509f94314",
+          "md5": "d904471aef8d09ac7cbe71f363060025"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.pkl-lang",
+          "module": "pkl-tools",
+          "version": {
+            "requires": "0.33.1"
+          }
+        },
+        {
+          "group": "com.palantir.javapoet",
+          "module": "javapoet",
+          "version": {
+            "requires": "0.6.0"
+          }
+        },
+        {
+          "group": "com.squareup",
+          "module": "kotlinpoet",
+          "version": {
+            "requires": "1.6.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-reflect"
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.21"
+          }
+        }
+      ],
+      "dependencyConstraints": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-reflect",
+          "version": {
+            "requires": "2.2.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "pkl-gradle-0.10.0.jar",
+          "url": "pkl-gradle-0.10.0.jar",
+          "size": 165305,
+          "sha512": "b61c347220e7a186f28ce2048292fd094ea3bf5e1aff9a51835542a093e695e33f8cf26bd105b70848a11005e98a41eed8cb8d6568781cac62e312da3b1353c9",
+          "sha256": "b877752e194e088a4cbc93ed5a49d5aeae7c59c5b41de9792e925af5a69f632e",
+          "sha1": "7e69c4a7ea1953f78e75015debd4043509f94314",
+          "md5": "d904471aef8d09ac7cbe71f363060025"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "pkl-gradle-0.10.0-javadoc.jar",
+          "url": "pkl-gradle-0.10.0-javadoc.jar",
+          "size": 79572,
+          "sha512": "a48549af64b5361984240d3d8d6ba4b00c18b17f6c3a17f3dc882e5f3dbfbab62635c6680b44b5ac3625b0df7b2362cb08283bbc20ca5a2d5e7a86b6d4f26010",
+          "sha256": "acbec1a3a633d2e48c58799e8ecc0d6ba94a054f4837e0add2a2916e59b6a9cf",
+          "sha1": "27b0641bfc79fe80b7de1bf5c03f6a80db7d5735",
+          "md5": "20908d3fa08a0aa4353a3e1d4e9ef908"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "pkl-gradle-0.10.0-sources.jar",
+          "url": "pkl-gradle-0.10.0-sources.jar",
+          "size": 43289,
+          "sha512": "7ffde8a0540d3041759479378549b13d3ffd98dac3c74f4f543efa5de012973c033ba467fc273c564dc094ac1de80f4403c3bbceb01e2856f60e94399732bc32",
+          "sha256": "854c1e493face3e1c7925d1ddbd909fdaf0df950f905889a0d65857c18cd4dee",
+          "sha1": "63faa63fabb57bf93268eeff32913e0244996ba5",
+          "md5": "5f1fa3979df56de091e7ac2cfc3d130d"
+        }
+      ]
+    }
+  ]
+}
